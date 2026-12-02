@@ -8,8 +8,9 @@ SSH into the Pi.
 
 Make Pi LED Control.sh executable with the command:
 
-chmod +x pi-led-control.sh  - chmod +x LED\ Pi\ Control.sh
+chmod +x LED\ Pi\ Control.sh
 
 Run the Interactive Menu.
+sudo ./LED\ Pi\ Control.sh
 
-sudo ./pi-led-control.sh   -  sudo ./LED\ Pi\ Control.sh
+Choose your option, and reboot.  
